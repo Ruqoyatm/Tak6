@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Task 6</title>
+</head>
+<body>
+    <!-- =============== NAVIGATION BAR =============== -->
+    <!-- Navigation bar: contains links to homepg, abt, services, contact, n external GitHub pg -->
+    <nav>
+    <!-- Hamburger menu checkbox -->
+    <input type="checkbox" id="menu-toggle" />
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <!-- Navigation links -->
+    <ul class="nav-links">
+        <li><a href="#homepage">Homepage</a></li>
+        <li><a href="#about-us">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/Ruqoyatm" target="_blank">External</a></li>
+    </ul>
+</nav>
+
+    <!-- =============== HERO SECTION =============== -->
+    <!-- Hero banner: features main heading and tagline text -->
+    <header class="hero-banner" id="homepage">
+        <div class="hero-text">
+            <h1>CONQUER</h1>
+            <p>Simple Bootstrap Template</p>
+        </div>
+    </header>
+
+    <!-- =============== MAIN CONTENT SECTION =============== -->
+    <!-- Introductory section displaying three feature cards -->
+    <section class="main-wrapper" id="about-us">
+        <div class="feature-row">
+
+            <!-- First info card: highlights Bootstrap version -->
+            <div class="info-card">
+                <img src="images/02.jpg" alt="image" class="card-img">
+                <div class="info-box">
+                    <h2 class="version">Bootstrap v3.3.6</h2>
+                    <p>Morbi sagittis justo a velit placerat ullamcorper quis velit. Sed convallis at 
+                        risus ullamcorper auctor. Praesent quis velit neque. Quisque semper porta nisi 
+                        vitae suscipit. Duis lectus magna, ornare ac scelerisque.</p>
+                    <button class="btn-success">Button Green</button>
+                </div>
+            </div>
+
+            <!-- Second info card: highlighs responsive design -->
+            <div class="info-card">
+                <img src="images/03.jpg" alt="image" class="card-img">
+                <div class="info-box">
+                    <h2 class="responsive">Responsive Design</h2>
+                    <p>Conquer Template is provided by TemplateMo free of charge. You can use it for any w
+                        ebsite type. No backlink is required. Images by Unsplash. Thanks for visiting!</p>
+                    <button class="btn-detail">See Details</button>
+                </div>
+            </div>
+            <!-- Third info card: highlights parallax layout -->
+            <div class="info-card">
+                <img src="images/04.jpg" alt="image" class="card-img">
+                <div class="info-box">
+                    <h2>Parallax Layout</h2>
+                    <p>Morbi sagittis justo a velit placerat ullamcorper quis velit. Sed convallis at 
+                        risus ullamcorper auctor. Praesent quis velit neque. Quisque semper porta nisi 
+                        vitae suscipit. Duis lectus magna, ornare ac scelerisque.</p>
+                    <button class="btn-danger">Button Red</button>
+                </div>
+            </div>
+        </div>
+        <!-- Two-column layout: showcases left and right content cards -->
+        <div class="double-layout">
+
+            <!-- Left column card -->
+            <div class="split-card">
+                <img src="images/05.jpg" alt="image" class="card-img">
+                <div class="split-content">
+                    <h2>Two Column Left Side</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam tempor eros eget 
+                        maximus, ut cursus sem euismod. Donec iaculis tristique odio at consectetur. 
+                        Nullam dignissim varius suscipit. Sed in leo sit amet velit finibus pretium. 
+                        Vestibulum vel mauris at erat mattis accumsan et ac lorem.</p>
+                </div>
+            </div>
+
+            <!-- Right column card -->
+            <div class="split-card">
+                <img src="images/06.jpg" alt="image" class="card-img">
+                <div class="split-content">
+                    <h2>Two Column Right Side</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam tempor eros eget
+                        maximus, ut cursus sem euismod. Donec iaculis tristique odio at consectetur. Nulla 
+                        dignissim varius suscipit. Sed in leo sit amet velit finibus pretium. Vestibulum vel 
+                        mauris at erat mattis accumsan et ac lorem.</p>
+                    <button class="btn-read">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== SERVICES SECTION =============== -->
+    <!-- Services banner: introduces key features -->
+    <section class="service-banner" id="services">
+        <div class="service-intro">
+            <h2>Our Services</h2>
+            <p>Nunc diam leo, fringilla vulputate elit lobortis, consectetur vestibulum quam. Sed id felis 
+                ligula. In euismod libero at magna dapibus, in rutrum velit lacinia. Etiam a mi quis arcu 
+                varius condimentum.</p>
+        </div>
+    </section>
+
+    <!-- ===============GALLERY SECTION =============== -->
+    <!-- Gallery section: displays multiple image cards with short descriptions -->
+    <section class="gallery-container">
+        <div class="grid-row">
+
+            <!-- Gallery card one -->
+            <div class="gallery-card">
+                <img src="images/08.jpg" alt="image" class="card-img">
+                <div class="gallery-info">
+                    <h3>Column One</h3>
+                    <p>Ut ac odio scelerisque ante ornare commodo. Sed faucibus dui libero, in tincidunt 
+                        purus pretium quis. Fusce posuere egestas enim eu viverra.</p>
+                </div>
+            </div>
+            <!-- Gallery card two -->
+            <div class="gallery-card">
+                <img src="images/09.jpg" alt="image" class="card-img">
+                <div class="gallery-info">
+                    <h3>Column Two</h3>
+                    <p>Ut ac odio scelerisque ante ornare commodo. Sed faucibus dui libero, in tincidunt 
+                        purus pretium quis.</p>
+                    <button class="btn-read">Read More</button>
+                </div>
+            </div>
+            <!-- Gallery card three -->
+            <div class="gallery-card">
+                <img src="images/10.jpg" alt="image" class="card-img">
+                <div class="gallery-info">
+                    <h3>Column Three</h3>
+                    <p>Ut ac odio scelerisque ante ornare commodo. Sed faucibus dui libero, in tincidunt 
+                        purus pretium quis. Fusce posuere egestas enim eu viverra.</p>
+                </div>
+            </div>
+            <!-- Gallery card four -->
+            <div class="gallery-card">
+                <img src="images/11.jpg" alt="image" class="card-img">
+                <div class="gallery-info">
+                    <h3>Column Four</h3>
+                    <p>Ut ac odio scelerisque ante ornare commodo. Sed faucibus dui libero, in tincidunt 
+                        purus pretium quis.</p>
+                    <button class="btn-more">Details</button>
+                </div>
+            </div>
+        </div>
+        <!-- Highlight area: Large column for detailed description -->
+        <div class="highlight-area">
+            <div class="highlight-card">
+                <img src="images/12.jpg" alt="image" class="card-img">
+                <div class="highlight-info">
+                    <h3>One Big Column</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam tempor eros eget eros 
+                        maximus, ut cursus sem euismod. Donec iaculis tristique odio at consectetur. Nullam 
+                        dignissim varius suscipit. Sed in leo sit amet velit finibus pretium. Vivamus dictum 
+                        nisi ac fermentum interdum.</p>
+                    <button class="btn-read">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== CONTACT SECTION =============== -->
+    <!-- Contact form: allows users to send messages or inquiries -->
+    <section class="contact-zone" id="contact">
+            <h3>Contact Form</h3>
+            <p>Nunc diam leo, fringilla vulputate elit lobortis, consectetur vestibulum quam. Sed id felis 
+                ligula. In euismod libero at magna dapibus, in rutrum velit lacinia. Etiam a mi quis arcu 
+                varius condimentum.</p>
+            <!-- Contact form with text inputs and message area -->   
+            <form class="contact-form">
+                <!-- Left Side -->
+                <div class="form-left">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    
+                    <button type="submit" class="btn-send">Send</button>
+                </div>
+                <!-- Right Side -->
+                 <div class="form-right">
+                    <textarea placeholder="Your message here" required></textarea>
+                 </div>
+
+            </form>
+        </section>
+
+    <!-- =============== FOOTER SECTION =============== -->
+    <!-- Footer: includes copyright info and designer credits -->
+    <footer>
+        <h3>Use it free!</h3>
+        <p class="footer-desc">“Conquer is free Bootstrap template from TemplateMo website. No backlink is 
+            required to use this layout.”</p>
+        <hr>
+        <p class="footer-copy">Copyright &copy; 2025 Designed by muhammed Rukoyat</p>
+        <p class="footer-copy">Website by <a href="https://github.com/Ruqoyatm" target="_blank">Rukoyat</a> & 
+            <a href="https://www.elegantthemes.com/" target="_blank">OS Templates</a></p>
+    </footer>
+</body>
+</html>

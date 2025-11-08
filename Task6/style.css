@@ -1,0 +1,584 @@
+/* =============== GLOBAL STYLES =============== */
+/* Reset and base styles for the entire pg */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =============== NAVIGATION BAR =============== */
+/* Hide the checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Hamburger icon */
+.hamburger {
+    display: none; 
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    cursor: pointer;
+    margin: 22px 22px 22px auto; 
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    background-color: white; 
+    border-radius: 2px;
+}
+
+/* Navbar container */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgb(28, 28, 39);
+    padding: 15px 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+}
+
+/* Navigation list layout */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual list styling */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border: 1.5px solid rgb(56, 55, 55);
+    padding: 10px 25px;
+    box-shadow: inset 0 -0.3px 0 white;
+    display: block;
+}
+
+/* Hover effect for navigation links */
+nav a:hover {
+    background-color: rgb(56, 55, 55);
+}
+
+.hamburger {
+    display: none;
+}
+
+/* =============== HERO BANNER =============== */
+.hero-banner {
+    height: 100vh;
+    background-image: url('images/01.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    line-height: 0.4;
+    color: white;
+}
+
+/* Hero banner title */
+.hero-text h1 {
+    font-size: 50px;
+    font-weight: lighter;
+    text-shadow: 0 2px 3px black, 0 2px 5px rgb(34, 12, 12);
+    initial-letter: 3px;
+}
+
+/* Hero banner subtitle */
+.hero-text p {
+    font-size: 22px;
+    font-weight: bolder;
+    word-spacing: 1px;
+    color: white;
+}
+
+/* =============== MAIN CONTENT WRAPPER =============== */
+.main-wrapper {
+    padding: 20px 60px;
+    margin-top: 60px;
+}
+
+/* Feature Row (3 cards) */
+.feature-row { 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 2em; 
+    justify-items: stretch; 
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Each info card */
+.info-card {
+    width: 100%;
+    font-size: 12px;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19);
+    background-color: rgb(238, 234, 234);
+}
+
+/* Image takes full width of the card */
+.card-img {
+    width: 100%;
+}
+
+/* Content inside info card */
+.info-box {
+    padding: 1px 10px 10px 10px;
+}
+
+/* Double layout ( 2 wide cards) */
+.double-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 2em;                       
+    width: 100%;                    
+    margin: 0;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+/* Each split card */
+.split-card {
+    width: 100%;                     
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2), 0 3px 10px rgba(0,0,0,0.19);
+    background-color: rgb(238, 234, 234);
+    border-radius: 5px;
+    text-align: center;              
+}
+
+/* Content inside split card */
+.split-content {
+    padding: 10px;                  
+}
+
+
+
+/* =============== TEXT COLORS =============== */
+.version {
+    color: rgb(36, 134, 36);
+}
+
+.responsive {
+    color: rgb(70, 70, 185);
+}
+
+/* =============== BUTTON STYLES =============== */
+/* Green Button */
+.btn-success {
+    background-color: rgb(36, 134, 36);
+    color: white;
+    cursor: pointer;
+    padding: 5px 18px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.btn-success:hover {
+    background-color: rgba(36, 134, 36, 0.6);
+}
+
+/* Blue Button */
+.btn-detail {
+    background-color: rgb(70, 70, 185);
+    color: white;
+    cursor: pointer;
+    padding: 5px 18px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.btn-detail:hover {
+    background-color: rgba(70, 70, 185, 0.6);
+}
+
+/* Red Button */
+.btn-danger {
+    background-color: rgb(94, 16, 16);
+    color: white;
+    cursor: pointer;
+    padding: 5px 18px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.btn-danger:hover {
+    background-color: rgba(94, 16, 16, 0.6);
+}
+
+/* White "Read More" and "Details" Buttons */
+.btn-read,
+.btn-more {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    padding: 5px 18px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.btn-read:hover,
+.btn-more:hover {
+    background-color: rgb(238, 234, 234);
+}
+
+/* =============== SERVICE BANNER SECTION =============== */
+.service-banner {
+    height: 50vh;
+    background-image: url('images/07.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    line-height: 1;
+    color: white;
+    padding: 13px;
+}
+
+/* Service banner paragraph */
+.service-banner p {
+    font-size: 12px;
+    margin-top: -10px;
+}
+
+/* =============== GALLERY SECTION =============== */
+.gallery-container {
+    padding: 2em 15px; 
+}
+
+/* Gallery row layout using GRID */
+.grid-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 3em; 
+    justify-items: stretch; 
+    text-align: center;
+}
+
+/* Individual gallery card */
+.gallery-card {
+    width: 100%;
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2), 0 3px 10px rgba(0,0,0,0.19);
+    background-color: rgb(238, 234, 234);
+    border-radius: 5px;
+}
+
+/* Content inside gallery card */
+.gallery-info {
+    padding: 10px;
+}
+
+
+/* Highlighted full-width card */
+.highlight-area {
+    display: flex;
+    justify-content: center;    
+    padding: 0 50px;            
+    margin-top: 25px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Highlight card */
+.highlight-card {
+    width: 100%;
+    max-width: 900px;          
+    background-color: rgb(238, 234, 234);
+    font-size: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2), 0 3px 10px rgba(0,0,0,0.19);
+    overflow: hidden;           
+}
+
+/* Image styling */
+.highlight-card img {
+    width: 100%;
+    display: block;
+    border-radius: 8px 8px 0 0; 
+}
+
+/* Highlight text box */
+.highlight-info {
+    padding: 15px;
+    text-align: center;
+}
+/* =============== CONTACT SECTION =============== */
+.contact-zone {
+    height: 100vh;
+    background-image: url('images/13.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+    margin-top: 10px;
+}
+
+/* Heading */
+.contact-zone h3 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Paragraph */
+.contact-zone p {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: black;
+    font-size: 13px;
+    padding: 12px;
+    border-radius: 5px;
+    max-width: 650px;
+}
+
+/* FORM CONTAINER: left + right */
+.contact-form {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.form-left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-left input {
+    width: 290px;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+}
+
+/* SEND BUTTON */
+.btn-send {
+    padding: 12px;
+    width: 120px;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-send:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* RIGHT SIDE (TEXTAREA) */
+.form-right textarea {
+    width: 420px;
+    height: 210px;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background: rgba(255,255,255,0.6);
+    font-size: 14px;
+    resize: vertical;
+}
+
+/* =============== FOOTER SECTION =============== */
+footer {
+    text-align: center;
+}
+
+/*==Styling footer heading==*/
+footer h2 {
+    margin-top: 25px;
+    font-style: italic;
+    font-weight: 1;
+    font-size: larger;
+}
+
+/* Footer small description */
+.footer-desc {
+    font-size: xx-small;
+    color: rgb(156, 154, 154);
+    margin-bottom: 20px;
+}
+
+/* Horizontal rule styling */
+hr {
+    height: 3px;
+    width: 95%;
+    color: rgba(255, 255, 255, 0.10);
+}
+
+/* Copyright text */
+.footer-copy {
+    font-size: 9px;
+    line-height: 18px;
+    margin-bottom: 15px;
+}
+/* =============== MOBILE RESPONSIVENESS =============== */
+@media screen and (max-width: 768px) {
+
+    /* Navbar: hide normal links, show hamburger */
+   nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: transparent;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: flex-start;
+    z-index: 10000;
+   }
+
+    /* Hamburger shown only on mobile */
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 20px;
+        background-color: rgb(28, 28, 39);
+        padding: 10px;
+        border-radius: 6px;
+        margin-left: auto;
+        cursor: pointer;
+        z-index: 100000;
+    }
+
+    .hamburger span {
+        display: block;
+        height: 3px;
+        background-color: white;
+        border-radius: 2px;
+    }
+
+    /* Hide menu on mobile */
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgb(28, 28, 39);
+        padding: 20px 0;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 9999;
+    }
+
+    nav ul li {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    /* show menu when checked */
+    #menu-toggle:checked + .hamburger + ul {
+        display: flex;
+    }
+
+    /* Mobile link style */
+    nav a {
+        border: none;
+        font-size: 16px;
+        padding: 12px 0;
+        box-shadow: none;
+        width: 100%;
+        display: block;
+    }
+    .hero-banner {
+        height: auto;
+        background-attachment: scroll;
+        padding: 80px 10px;
+    }
+    .hero-text h1 {
+        font-size: 32px;
+    }
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    /* Feature Row (3 cards -> 1 column) */
+    .feature-row {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
+
+    /* Double layout (2 cards -> 1 column) */
+    .double-layout {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
+    .split-card {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    /* Gallery Section (4 columns -> 2 columns) */
+    .grid-row {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
+
+    /* Contact Form */
+     .contact-form {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        align-items: center;
+    }
+     .form-left input,
+     .form-right textarea,
+     .btn-send {
+        width: 90%;
+    }
+
+    .form-right textarea {
+        height: 150px;
+    }
+     
+    /* SHOW MENU WHEN CHECKED */
+    #menu-toggle:checked + .hamburger + ul {
+        display: flex;
+    }
+
+/* Main Wrapper padding adjustment if needed */
+    .main-wrapper {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* Highlight card padding */
+    .highlight-info {
+        padding: 8px;
+    }
+}
