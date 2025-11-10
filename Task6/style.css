@@ -571,7 +571,7 @@ hr {
         display: flex;
     }
 
-/* Main Wrapper padding adjustment if needed */
+
     .main-wrapper {
         padding-left: 15px;
         padding-right: 15px;
@@ -582,3 +582,4 @@ hr {
         padding: 8px;
     }
 }
+
